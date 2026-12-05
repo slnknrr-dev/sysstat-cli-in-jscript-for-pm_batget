@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<package>
+<job id="iostat"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="sysstat.js"/><script language="JScript">main("iostat");</script></job>
+<job id="sar"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="sysstat.js"/><script language="JScript">main("sar");</script></job>
+<job id="vmstat"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="sysstat.js"/><script language="JScript">main("vmstat");</script></job>
+</package>

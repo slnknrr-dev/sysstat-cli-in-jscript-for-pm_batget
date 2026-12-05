@@ -1,0 +1,19 @@
+name: release
+
+# Checks the sources and the wrappers jspkg writes, tests them as batget installs them and as batpak packs,
+# and, when the version in README.md has no release yet, releases it from main.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    uses: slnknrr-dev/jslib-lib-in-jscript-for-pm_batget/.github/workflows/jspkg.yml@v0.2.1
+    with:
+      jslib: v0.2.1

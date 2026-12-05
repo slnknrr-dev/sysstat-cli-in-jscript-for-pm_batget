@@ -1,0 +1,11 @@
+*.cmd -text
+*.bat -text
+*.js -text
+*.txt -text
+*.sh text eol=lf
+*.out text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.vbs -text
+*.ps1 -text
+*.ini -text
